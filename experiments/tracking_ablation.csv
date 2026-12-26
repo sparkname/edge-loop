@@ -1,0 +1,10 @@
+tracker,condition,frames,id_switch_proxy,reid_frames_mean,reid_events,mean_tracks,avg_fps,vram_peak_mb,gpu_used_mb,notes
+default,none,250,0,,0,1.348,84.684,56.1,884.1,proxy metrics; no MOT ground truth
+occlude,none,250,1,,0,1.288,82.5,56.1,884.1,proxy metrics; no MOT ground truth
+strict,none,250,0,,0,1.356,85.852,65.8,894.1,proxy metrics; no MOT ground truth
+default,intermittent_occlude,250,0,0.6,5,0.792,88.639,71.5,898.1,proxy metrics; no MOT ground truth
+occlude,intermittent_occlude,250,1,0.8,5,0.732,84.286,77.2,902.1,proxy metrics; no MOT ground truth
+strict,intermittent_occlude,250,2,1.2,5,0.78,83.14,81.6,926.1,proxy metrics; no MOT ground truth
+default,dark_noise,250,0,,0,1.112,58.127,86.5,930.1,proxy metrics; no MOT ground truth
+occlude,dark_noise,250,0,,0,1.072,58.405,56.1,884.1,proxy metrics; no MOT ground truth
+strict,dark_noise,250,0,,0,1.068,58.651,61.8,888.1,proxy metrics; no MOT ground truth

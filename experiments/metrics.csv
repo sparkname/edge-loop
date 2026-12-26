@@ -1,0 +1,14 @@
+timestamp,run_id,stage,backend,precision,model,imgsz,source,frames,avg_fps,p50_ms,p95_ms,mean_ms,vram_peak_mb,vram_reserved_mb,gpu_used_mb,notes
+2026-12-26T09:41:39.067725+00:00,phase1_fp32_baseline,phase1_baseline,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,77.009,11.83,18.416,12.985,56.1,68.0,884.1,perturb=none; track=True
+2026-12-26T09:41:51.408272+00:00,phase2_pytorch_fp32,phase2_backend,pytorch,fp32,yolo11n.pt,640,data\videos\people_count.mp4,120,96.017,9.952,13.747,10.415,56.1,68.0,884.1,detector-only; no tracker
+2026-12-26T09:41:51.408272+00:00,phase2_pytorch_fp16,phase2_backend,pytorch,fp16,yolo11n.pt,640,data\videos\people_count.mp4,120,98.276,9.662,13.687,10.175,48.6,68.0,892.1,detector-only; no tracker
+2026-12-26T09:41:51.420300+00:00,phase2_ort_cuda,phase2_backend,onnxruntime-cuda,fp32,yolo11n.onnx,640,data\videos\people_count.mp4,120,68.575,14.619,16.651,14.583,41.5,66.0,970.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; detector-only"
+2026-12-26T09:41:51.421301+00:00,phase2_ort_cpu,phase2_backend,onnxruntime-cpu,fp32,yolo11n.onnx,640,data\videos\people_count.mp4,120,33.753,29.409,32.021,29.627,41.5,66.0,892.1,providers=['CPUExecutionProvider']; detector-only
+2026-12-26T09:42:09.004957+00:00,phase5_none,phase1_baseline,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,82.543,11.636,15.501,12.115,56.1,68.0,884.1,perturb=none; track=True
+2026-12-26T09:42:19.013297+00:00,phase5_dark,phase1_baseline,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,81.915,11.514,15.757,12.208,56.1,68.0,884.1,perturb=dark; track=True
+2026-12-26T09:42:29.066335+00:00,phase5_bright,phase1_baseline,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,83.02,11.349,16.076,12.045,56.1,68.0,884.1,perturb=bright; track=True
+2026-12-26T09:42:36.659596+00:00,phase5_occlude,phase1_baseline,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,86.204,10.935,15.201,11.6,56.1,68.0,884.1,perturb=occlude; track=True
+2026-12-26T09:44:48.631290+00:00,phase5_none,phase5_robustness,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,82.445,11.453,16.196,12.129,56.1,68.0,884.1,perturb=none; track=True
+2026-12-26T09:45:00.357054+00:00,phase5_dark,phase5_robustness,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,80.208,11.494,17.015,12.468,56.1,68.0,884.1,perturb=dark; track=True
+2026-12-26T09:45:12.088013+00:00,phase5_bright,phase5_robustness,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,81.744,11.514,16.133,12.233,56.1,68.0,884.1,perturb=bright; track=True
+2026-12-26T09:45:21.368795+00:00,phase5_occlude,phase5_robustness,pytorch,fp32,yolo11n.pt,640,data/videos/people_count.mp4,240,85.358,11.132,15.311,11.715,56.1,68.0,884.1,perturb=occlude; track=True

@@ -1,0 +1,25 @@
+model:
+  name: yolo11n.pt
+  imgsz: 640
+  conf: 0.35
+  iou: 0.45
+  device: 0
+  tracker: bytetrack.yaml
+
+runtime:
+  source: data/videos/people_count.mp4
+  max_frames: 0
+  show: true
+  save_video: true
+
+metrics:
+  warmup_frames: 10
+  csv_path: experiments/metrics.csv
+
+nlu:
+  backend: rules
+  llm_timeout_s: 8
+
+demo:
+  window_name: EdgeLoop
+  region_split: 0.5

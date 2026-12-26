@@ -1,0 +1,22 @@
+imgsz,batch,backend,precision,io_binding,avg_fps,p50_ms,p95_ms,mean_ms,vram_peak_mb,vram_reserved_mb,gpu_used_mb,notes
+320,1,pytorch,fp32,False,94.454,10.15,13.311,10.587,45.6,66.0,882.1,detector-only; fps is images/sec
+320,1,pytorch,fp16,False,94.828,9.652,14.254,10.545,42.2,62.0,886.1,detector-only; fps is images/sec
+320,1,onnxruntime-cuda,fp32,False,139.688,6.827,9.171,7.159,37.0,42.0,914.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+320,1,onnxruntime-cpu,fp32,False,92.101,10.978,12.288,10.858,37.0,42.0,868.1,providers=['CPUExecutionProvider']; fps is images/sec
+480,1,pytorch,fp32,False,97.646,9.369,13.73,10.241,54.9,74.0,900.1,detector-only; fps is images/sec
+480,1,pytorch,fp16,False,89.286,10.299,15.832,11.2,53.9,74.0,900.1,detector-only; fps is images/sec
+480,1,onnxruntime-cuda,fp32,False,102.415,9.297,12.696,9.764,48.7,72.0,976.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+480,1,onnxruntime-cpu,fp32,False,53.32,18.499,20.484,18.755,48.7,72.0,898.1,providers=['CPUExecutionProvider']; fps is images/sec
+640,1,pytorch,fp32,False,98.423,9.377,14.461,10.16,71.3,82.0,908.1,detector-only; fps is images/sec
+640,1,pytorch,fp16,False,93.767,10.184,13.627,10.665,66.8,86.0,912.1,detector-only; fps is images/sec
+640,1,onnxruntime-cuda,fp32,False,67.995,14.59,15.96,14.707,59.7,82.0,986.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+640,1,onnxruntime-cpu,fp32,False,30.976,32.035,35.828,32.283,59.7,82.0,908.1,providers=['CPUExecutionProvider']; fps is images/sec
+640,1,pytorch,fp32,False,98.494,9.669,13.291,10.153,83.1,94.0,920.1,detector-only; fps is images/sec
+640,1,onnxruntime-cuda,fp32,False,66.58,15.034,16.625,15.02,68.9,86.0,990.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+640,1,onnxruntime-cuda,fp32,True,63.658,15.581,17.647,15.709,68.9,86.0,998.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+640,4,pytorch,fp32,False,222.789,17.464,23.417,17.954,100.3,118.0,954.1,detector-only; fps is images/sec
+640,4,onnxruntime-cuda,fp32,False,70.599,56.859,58.569,56.658,41.9,62.0,1184.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+640,4,onnxruntime-cuda,fp32,True,66.509,59.041,67.602,60.142,41.9,62.0,1216.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+640,8,pytorch,fp32,False,256.997,31.066,32.739,31.129,164.4,196.0,1064.1,detector-only; fps is images/sec
+640,8,onnxruntime-cuda,fp32,False,74.277,108.856,112.129,107.705,51.7,70.0,1480.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"
+640,8,onnxruntime-cuda,fp32,True,70.749,113.175,117.389,113.076,51.7,70.0,1544.1,"providers=['CUDAExecutionProvider', 'CPUExecutionProvider']; fps is images/sec"

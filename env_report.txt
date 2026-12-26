@@ -1,0 +1,35 @@
+generated_at: 2026-12-26T09:30:21.225043+00:00
+python: 3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]
+executable: C:\Users\lin\Desktop\next program\.venv\Scripts\python.exe
+platform: Windows-11-10.0.26300-SP0
+
+=== nvidia-smi ===
+Sat Dec 26 17:30:21 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 581.95                 Driver Version: 581.95         CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3050 ...  WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   48C    P8              4W /   80W |     163MiB /   4096MiB |     59%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            2680    C+G   D:\cursor\Cursor.exe                  N/A      |
+|    0   N/A  N/A           32856    C+G   ...)\ByteDance\douyin\douyin.exe      N/A      |
++-----------------------------------------------------------------------------------------+
+
+=== torch ===
+torch: 2.6.0+cu124
+cuda_available: True
+cuda_built: 12.4
+device: NVIDIA GeForce RTX 3050 Laptop GPU
+vram_gb: 4.0
+capability: 8.6

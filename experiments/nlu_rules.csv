@@ -1,0 +1,14 @@
+text,exp_intent,got_intent,exp_class,got_class,exp_region,got_region,pass
+找到人,search,search,person,person,,,True
+追踪行人,track,track,person,person,,,True
+统计画面中的人,count,count,person,person,,,True
+导航到左边区域并寻找人,navigate_region,navigate_region,person,person,left,left,True
+去右边,navigate_region,navigate_region,,,right,right,True
+停止,stop,stop,,,,,True
+find person,search,search,person,person,,,True
+track the person,track,track,person,person,,,True
+how many cups,count,count,cup,cup,,,True
+go to left region,navigate_region,navigate_region,,,left,left,True
+please follow the dog,track,track,dog,dog,,,True
+asdf qwer,unknown,unknown,,,,,True
+,unknown,unknown,,,,,True

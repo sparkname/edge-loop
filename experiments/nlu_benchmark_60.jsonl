@@ -1,0 +1,67 @@
+{"text": "找到人", "category": "standard", "intent": "search", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "追踪行人", "category": "standard", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "统计画面中的人", "category": "standard", "intent": "count", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "导航到左边区域并寻找人", "category": "standard", "intent": "navigate_region", "target_class": "person", "region": "left", "expect_degraded": false}
+{"text": "去右边", "category": "standard", "intent": "navigate_region", "target_class": null, "region": "right", "expect_degraded": false}
+{"text": "停止", "category": "standard", "intent": "stop", "target_class": null, "region": null, "expect_degraded": false}
+{"text": "find person", "category": "standard", "intent": "search", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "track the person", "category": "standard", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "how many cups", "category": "standard", "intent": "count", "target_class": "cup", "region": null, "expect_degraded": false}
+{"text": "go to left region", "category": "standard", "intent": "navigate_region", "target_class": null, "region": "left", "expect_degraded": false}
+{"text": "please follow the dog", "category": "standard", "intent": "track", "target_class": "dog", "region": null, "expect_degraded": false}
+{"text": "寻找杯子", "category": "standard", "intent": "search", "target_class": "cup", "region": null, "expect_degraded": false}
+{"text": "统计椅子数量", "category": "standard", "intent": "count", "target_class": "chair", "region": null, "expect_degraded": false}
+{"text": "跟踪那辆汽车", "category": "standard", "intent": "track", "target_class": "car", "region": null, "expect_degraded": false}
+{"text": "取消当前任务", "category": "standard", "intent": "stop", "target_class": null, "region": null, "expect_degraded": false}
+{"text": "帮我盯着穿黑衣服那个", "category": "colloquial", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "看着那个行人", "category": "colloquial", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "瞅着画面里的人", "category": "colloquial", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "左上角有几个人", "category": "colloquial", "intent": "count", "target_class": "person", "region": "left", "expect_degraded": false}
+{"text": "右边有多少人", "category": "colloquial", "intent": "count", "target_class": "person", "region": "right", "expect_degraded": false}
+{"text": "帮我找一下杯子", "category": "colloquial", "intent": "search", "target_class": "cup", "region": null, "expect_degraded": false}
+{"text": "跟着那只狗", "category": "colloquial", "intent": "track", "target_class": "dog", "region": null, "expect_degraded": false}
+{"text": "数一数有几个瓶子", "category": "colloquial", "intent": "count", "target_class": "bottle", "region": null, "expect_degraded": false}
+{"text": "去左边看看", "category": "colloquial", "intent": "navigate_region", "target_class": null, "region": "left", "expect_degraded": false}
+{"text": "先停一下", "category": "colloquial", "intent": "stop", "target_class": null, "region": null, "expect_degraded": false}
+{"text": "把那个人找出来", "category": "colloquial", "intent": "search", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "中间区域有几把椅子", "category": "colloquial", "intent": "count", "target_class": "chair", "region": "center", "expect_degraded": false}
+{"text": "帮我跟着行人走", "category": "colloquial", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "追终人", "category": "typo", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "跟综行人", "category": "typo", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "统计一下哈画面里多少个", "category": "typo", "intent": "count", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "寻早杯子", "category": "typo", "intent": "unknown", "target_class": "cup", "region": null, "expect_degraded": true}
+{"text": "到左变区域", "category": "typo", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "停只", "category": "typo", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "找倒行人", "category": "typo", "intent": "unknown", "target_class": "person", "region": null, "expect_degraded": true}
+{"text": "统记画面中的人", "category": "typo", "intent": "unknown", "target_class": "person", "region": null, "expect_degraded": true}
+{"text": "追钟那个杯子", "category": "typo", "intent": "unknown", "target_class": "cup", "region": null, "expect_degraded": true}
+{"text": "导行到右边", "category": "typo", "intent": "navigate_region", "target_class": null, "region": "right", "expect_degraded": false}
+{"text": "人 追踪", "category": "typo", "intent": "track", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "几个 统计 人", "category": "typo", "intent": "count", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "先去右边区域然后追踪行人", "category": "compound", "intent": "navigate_region", "target_class": "person", "region": "right", "expect_degraded": false}
+{"text": "先找到人再统计人数", "category": "compound", "intent": "count", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "搜索左边的杯子然后停下", "category": "compound", "intent": "stop", "target_class": "cup", "region": "left", "expect_degraded": false}
+{"text": "去右侧并追踪行人", "category": "compound", "intent": "navigate_region", "target_class": "person", "region": "right", "expect_degraded": false}
+{"text": "找到狗之后跟着它", "category": "compound", "intent": "track", "target_class": "dog", "region": null, "expect_degraded": false}
+{"text": "统计人数并追踪", "category": "compound", "intent": "count", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "导航到中间然后寻找椅子", "category": "compound", "intent": "navigate_region", "target_class": "chair", "region": "center", "expect_degraded": false}
+{"text": "先停止再重新找到人", "category": "compound", "intent": "stop", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "左边计数然后去右边", "category": "compound", "intent": "count", "target_class": "person", "region": "left", "expect_degraded": false}
+{"text": "追踪行人并统计", "category": "compound", "intent": "count", "target_class": "person", "region": null, "expect_degraded": false}
+{"text": "今天天气不错", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "随便看看", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "停止一下再继续", "category": "ambiguous", "intent": "stop", "target_class": null, "region": null, "expect_degraded": false}
+{"text": "asdf qwer", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "你好", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "帮我做一件事", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "这个系统怎么样", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "嗯", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "继续", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "看看画面", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "目标呢", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "12345", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "请开始吧谢谢", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "我不知道要干什么", "category": "ambiguous", "intent": "unknown", "target_class": null, "region": null, "expect_degraded": true}
+{"text": "右下角那个人", "category": "colloquial", "intent": "navigate_region", "target_class": "person", "region": "right", "expect_degraded": false}
+{"text": "左下有没有杯子", "category": "colloquial", "intent": "navigate_region", "target_class": "cup", "region": "left", "expect_degraded": false}
